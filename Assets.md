@@ -9,3 +9,7 @@
 ## authenticated page
 
 ![image](https://user-images.githubusercontent.com/3322836/177653132-e83891f6-ddbe-48eb-92ed-a01053854289.png)
+
+## usil icon
+
+![image](https://user-images.githubusercontent.com/3322836/177663254-bb887af6-896c-48f1-991c-180c8acc3ed0.png)
